@@ -26,6 +26,6 @@ For every response you get from the server, there is a response code called `cod
 
 # Endpoints
 
-- [Database specifics endpoints](database_specific.md)
-- [Users endpoints](users.md)
-- [Playlists endpoints](playlists.md)
+- [Database specifics endpoints](database-specific-endpoints)
+- [Users endpoints](users-endpoints)
+- [Playlists endpoints](playlists-endpoints)
