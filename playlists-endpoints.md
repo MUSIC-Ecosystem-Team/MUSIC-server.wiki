@@ -1,4 +1,4 @@
-[Back to home documentation](home.md)
+[Back to home documentation](./)
 
 # Playlists endpoints
 
@@ -323,4 +323,4 @@
 
 <br>
 
-[Back to home documentation](home.md)
+[Back to home documentation](./)
